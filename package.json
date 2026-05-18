@@ -1,0 +1,22 @@
+{
+  "name": "oobe-autonomous-agent",
+  "version": "1.0.0",
+  "description": "OOBE Protocol Autonomous Agent for Superteam Earn Bounty",
+  "scripts": {
+    "register": "tsx src/agent.ts register",
+    "run": "tsx src/agent.ts run",
+    "cycle": "tsx src/agent.ts cycle",
+    "consumer": "tsx src/consumer.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@oobe-protocol-labs/synapse-sap-sdk": "^0.17.0",
+    "@solana/web3.js": "^1.90.0",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.22.1",
+    "typescript": "^5.5.0"
+  }
+}
